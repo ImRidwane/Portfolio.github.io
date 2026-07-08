@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ridwane Abdoulbaki — Full Stack Engineer</title>
+<meta name="description" content="Portfolio of Ridwane Abdoulbaki — full stack engineer, CS student at Penn State Harrisburg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Redline strip: fixed top instrument bar -->
+<div class="redline" id="redline" aria-hidden="true"></div>
+
+<header class="console-bar">
+  <a href="#top" class="brand">RA<span class="brand-dot">//</span>ENGINEER</a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="console-nav" id="consoleNav">
+    <a href="#work" data-nav>Work</a>
+    <a href="#about" data-nav>About</a>
+    <a href="#stack" data-nav>Stack</a>
+    <a href="#contact" data-nav>Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ══════════ HERO: instrument cluster ══════════ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Full Stack Engineer &mdash; Penn State Harrisburg</p>
+        <h1 class="hero-title">
+          Ridwane Abdoulbaki<br>
+          <span class="hero-title-sub">builds interfaces the way engineers build machines.</span>
+        </h1>
+        <p class="hero-sub">
+          Robotics technician by day, full stack engineer in training the rest of the time &mdash;
+          currently deep in a BWS internship curriculum, shipping a project every module.
+          Everything below runs on plain HTML, CSS, and JavaScript. No frameworks hiding the work.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">View the work</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-cluster" id="heroCluster" aria-hidden="true">
+        <svg viewBox="0 0 300 300" class="gauge">
+          <circle class="gauge-track" cx="150" cy="150" r="120"></circle>
+          <circle class="gauge-fill" id="gaugeFill" cx="150" cy="150" r="120"></circle>
+          <g class="gauge-ticks" id="gaugeTicks"></g>
+          <text x="150" y="140" class="gauge-num" id="gaugeNum">0</text>
+          <text x="150" y="168" class="gauge-label">MODULES SHIPPED</text>
+        </svg>
+        <div class="cluster-readouts">
+          <div class="readout">
+            <span class="readout-num" data-count="3">0</span>
+            <span class="readout-label">Years in CS + Robotics</span>
+          </div>
+          <div class="readout">
+            <span class="readout-num" data-count="17">0</span>
+            <span class="readout-label">Module Curriculum</span>
+          </div>
+          <div class="readout">
+            <span class="readout-num" data-count="0">0</span>
+            <span class="readout-label">External Libraries Used</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ WORK ══════════ -->
+  <section class="work" id="work">
+    <div class="section-head">
+      <p class="eyebrow">Selected work</p>
+      <h2>Five builds, one shop</h2>
+      <p class="section-sub">Three shipped inside the BWS internship curriculum, two built independently. Every stat below is real &mdash; pulled from the project's actual spec, not filler.</p>
+    </div>
+
+    <div class="garage-rows" id="garageRows"></div>
+  </section>
+
+  <!-- ══════════ ABOUT ══════════ -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-copy">
+        <p class="eyebrow">Behind the wheel</p>
+        <h2>From the warehouse floor to the console.</h2>
+        <p>
+          I'm a Computer Science student at Penn State Harrisburg, working through a
+          17-module Full Stack Engineer internship at BWS Inc. that ends every module in a
+          deployed project &mdash; the five on this page are the results. Alongside school and the
+          internship, I work as a Robotics Technician at Allen Distribution and carry a few
+          years of warehouse and logistics experience from DHL Supply Chain before that.
+        </p>
+        <p>
+          Cars are the thread that runs through almost everything I build outside of
+          coursework &mdash; hypercars, supercars, JDM builds. Right now that's showing up in a
+          longer-term concept: a React-based automotive infotainment simulator that switches
+          UI modes based on gear state, built with an eye toward eventually licensing the
+          concept to an OEM.
+        </p>
+        <div class="about-facts">
+          <div class="fact"><span class="fact-k">Currently</span><span class="fact-v">Full Stack Engineer Intern, BWS Inc.</span></div>
+          <div class="fact"><span class="fact-k">Also</span><span class="fact-v">Robotics Technician, Allen Distribution</span></div>
+          <div class="fact"><span class="fact-k">Studying</span><span class="fact-v">B.S. Computer Science, Penn State Harrisburg</span></div>
+          <div class="fact"><span class="fact-k">Code style</span><span class="fact-v">Vanilla JS, no frameworks, files split by concern</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ STACK ══════════ -->
+  <section class="stack" id="stack">
+    <div class="section-head">
+      <p class="eyebrow">Under the hood</p>
+      <h2>Toolbox</h2>
+    </div>
+    <div class="stack-grid" id="stackGrid"></div>
+  </section>
+
+  <!-- ══════════ CONTACT ══════════ -->
+  <section class="contact" id="contact">
+    <div class="contact-panel">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Open to internship and junior engineering roles.</h2>
+      <p class="section-sub">The fastest way to reach me is GitHub or email &mdash; I check both daily.</p>
+      <div class="contact-links">
+        <a href="https://github.com/ImRidwane" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-link-k">GitHub</span>
+          <span class="contact-link-v">github.com/ImRidwane</span>
+        </a>
+        <a href="#" class="contact-link" id="emailLink">
+          <span class="contact-link-k">Email</span>
+          <span class="contact-link-v">Copy address</span>
+        </a>
+        <a href="https://www.linkedin.com/in/ridwane-abdoulbaki-7bb63b28a/" target="_blank" rel="noopener" class="contact-link" id="linkedinLink">
+          <span class="contact-link-k">LinkedIn</span>
+          <span class="contact-link-v">Connect</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Ridwane Abdoulbaki. Built with HTML, CSS, and JavaScript &mdash; naturally.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
