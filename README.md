@@ -8,7 +8,7 @@ I put the projects I'm proudest of at the top:
 
 - **JARVIS**: a voice assistant I started in high school and rebuilt in Python with the OpenAI SDK. [Repo](https://github.com/ImRidwane/JARVIS)
 - **Dreamer's Garage**: a car showcase site with a scroll-triggered carousel and an auto-cycling featured section, all in vanilla JavaScript. [Live](https://imridwane.github.io/CarShow.github.io/)
-- **Blackjack**: I took a Java Blackjack project from class and rebuilt it as a browser game. [Repo](https://github.com/ImRidwane/BlackJack.github.io)
+- **Blackjack**: I took a Java Blackjack project from class and rebuilt it as a browser game. [Live](https://imridwane.github.io/BlackJack.github.io/)
 - **Fieldwork**: a field logbook for materials used, near misses, and notes. Everything stays in your browser. [Repo](https://github.com/ImRidwane/Foreman-Log-CRM-System)
 - **Star Wars Character Generator**: a React app that pulls a random character from a public API. [Live](https://imridwane.github.io/starwars-generator/)
 
