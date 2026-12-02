@@ -8,7 +8,7 @@ Personal portfolio site for Ridwane Abdoulbaki, a Computer Science student at Pe
 |---|---|---|
 | JARVIS — AI voice assistant | Python, Speech Recognition, OpenAI API | [Repo](https://github.com/ImRidwane/JARVIS) |
 | Dreamer's Garage — car showcase | Vanilla JavaScript, HTML, CSS | [Live](https://imridwane.github.io/CarShow.github.io/) |
-| Blackjack | JavaScript, HTML, CSS | [Repo](https://github.com/ImRidwane/BlackJack.github.io) |
+| Blackjack | JavaScript, HTML, CSS | [Live](https://imridwane.github.io/BlackJack.github.io/) |
 | Fieldwork — personal field logbook | JavaScript, browser storage, CSV export | [Repo](https://github.com/ImRidwane/Foreman-Log-CRM-System) |
 | Star Wars Character Generator | React, REST API | [Live](https://imridwane.github.io/starwars-generator/) |
 
