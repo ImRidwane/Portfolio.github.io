@@ -27,10 +27,10 @@ HTML5, CSS3 (custom properties, Grid, Flexbox), and vanilla JavaScript. Fonts (R
 
 ```
 .
+├── assets/      # car photos used in the Dreamer's Garage slideshow
 ├── index.html   # page structure and sections
 ├── style.css    # design tokens and styles
-├── script.js    # project/experience data and rendering, animations
-└── assets/      # car photos used in the Dreamer's Garage slideshow
+└── script.js    # project/experience data and rendering, animations
 ```
 
 ## Run locally
