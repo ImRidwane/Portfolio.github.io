@@ -1,40 +1,35 @@
-# Ridwane Abdoulbaki — Portfolio
-Personal portfolio site for Ridwane Abdoulbaki, a Computer Science student at Penn State Harrisburg (May 2028) with a background in warehouse robotics and automation. It showcases my projects, work experience, and skills.
+# My Portfolio
+This is my personal portfolio site. I'm Ridwane, a Computer Science student at Penn State Harrisburg, and before I got into software I worked in warehouse robotics, so a lot of what I build comes from wanting to understand how systems actually run.
 
-**Live site:** https://imridwane.github.io/Portfolio.github.io/
+Live site: https://imridwane.github.io/Portfolio.github.io/
 
-## Featured projects
-| Project | Stack | Link |
-|---|---|---|
-| JARVIS — AI voice assistant | Python, Speech Recognition, OpenAI API | [Repo](https://github.com/ImRidwane/JARVIS) |
-| Dreamer's Garage — car showcase | Vanilla JavaScript, HTML, CSS | [Live](https://imridwane.github.io/CarShow.github.io/) |
-| Blackjack | JavaScript, HTML, CSS | [Live](https://imridwane.github.io/BlackJack.github.io/) |
-| Fieldwork — personal field logbook | JavaScript, browser storage, CSV export | [Repo](https://github.com/ImRidwane/Foreman-Log-CRM-System) |
-| Star Wars Character Generator | React, REST API | [Live](https://imridwane.github.io/starwars-generator/) |
+## What's on it
+I put the projects I'm proudest of at the top:
 
-## Features
-- Dashboard-inspired design: animated hero gauge, scroll-progress "redline" bar, and spec-sheet project cards
-- Scroll-triggered reveal animations and an auto-cycling car slideshow
-- Data-driven rendering: projects, experience, education, and skills are plain JavaScript arrays
-- Responsive layout (CSS Grid and Flexbox) with a mobile navigation menu
-- Respects `prefers-reduced-motion`
-- No frameworks or build step
+- **JARVIS**: a voice assistant I started in high school and rebuilt in Python with the OpenAI SDK. [Repo](https://github.com/ImRidwane/JARVIS)
+- **Dreamer's Garage**: a car showcase site with a scroll-triggered carousel and an auto-cycling featured section, all in vanilla JavaScript. [Live](https://imridwane.github.io/CarShow.github.io/)
+- **Blackjack**: I took a Java Blackjack project from class and rebuilt it as a browser game. [Repo](https://github.com/ImRidwane/BlackJack.github.io)
+- **Fieldwork**: a field logbook for materials used, near misses, and notes. Everything stays in your browser. [Repo](https://github.com/ImRidwane/Foreman-Log-CRM-System)
+- **Star Wars Character Generator**: a React app that pulls a random character from a public API. [Live](https://imridwane.github.io/starwars-generator/)
 
-## Tech
-HTML5, CSS3 (custom properties, Grid, Flexbox), and vanilla JavaScript. Fonts (Rajdhani, Inter, JetBrains Mono) load from Google Fonts.
+Below the projects there's my work experience, education, skills, and how to reach me.
 
-## Project structure
+## How it's built
+Plain HTML, CSS, and JavaScript. No frameworks, no build step. I wanted to keep it simple and show that I can build things without leaning on a library.
+The look is inspired by a car dashboard, which fits since I'm a car guy. There's an animated gauge at the top, a progress bar across the page as you scroll, and the projects are laid out like spec sheets. The cards fade in as you scroll, and the Dreamer's Garage card cycles through car photos.
 
+The projects, jobs, and skills are all stored as arrays at the top of `script.js`, so updating the site just means editing those.
+
+## Files
 ```
-.
-├── assets/      # car photos used in the Dreamer's Garage slideshow
-├── index.html   # page structure and sections
-├── script.js    # project/experience data and rendering, animations
-└── style.css    # design tokens and styles
+index.html   page structure
+style.css    colors, fonts, layout
+script.js    my project and experience data, plus the animations
+assets/      car photos for the Dreamer's Garage card
 ```
 
-## Run locally
-No install needed. Clone the repo and open `index.html` in a browser, or serve it locally:
+## Running it locally
+Clone it and open `index.html`, or start a small server:
 
 ```bash
 git clone https://github.com/ImRidwane/Portfolio.github.io.git
@@ -42,15 +37,4 @@ cd Portfolio.github.io
 python -m http.server 8000
 ```
 
-Then visit http://localhost:8000.
-
-## Customize
-Edit the data arrays at the top of `script.js` (`PROJECTS`, `EXPERIENCE`, `EDUCATION`, `STACK`). Colors and fonts are defined as CSS variables at the top of `style.css`.
-
-## Deploy
-Hosted with GitHub Pages: push to the default branch, then enable Pages under **Settings → Pages**.
-
-## Contact
-- Email: ridwane670@gmail.com
-- LinkedIn: [ridwane-abdoulbaki](https://www.linkedin.com/in/ridwane-abdoulbaki-7bb63b28a/)
-- GitHub: [@ImRidwane](https://github.com/ImRidwane)
+Then go to http://localhost:8000. The fonts load from Google Fonts, so you need to be online for those.
